@@ -1,4 +1,4 @@
-# mdatp-toolkit
+# mdatp-toolkit - Defender for Endpoint Linux
 
 A collection of operational utilities for managing and automating Microsoft Defender for Endpoint (mdatp).
 
